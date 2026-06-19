@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# MLflow runtime data
+mlruns/
+mlartifacts/
+*.db
+
+# Local configuration and credentials
+.env
+.aws/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
